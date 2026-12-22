@@ -4,10 +4,17 @@ namespace W2Devices;
 
 public class Device
 {
-    public string Name { get; set; } = "未命名设备";
-    public string Address { get; set; } = "未配置";
+
+   public string Name { get; }
+    public string Address { get; }
     public bool IsConnected { get; private set; }
 
+    public Device (string name,string address)
+    {
+        Name = name;
+        Address = address;
+        Console.WriteLine($"[{Name}]对象已创建。");
+    }
     public void Connect()
     {
         if (IsConnected)

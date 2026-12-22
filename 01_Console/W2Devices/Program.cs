@@ -6,15 +6,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        Device plc = new Device();
-        plc.Name = "PLC-01";
-        plc.Address = "192.168.1.10";
 
-        Device meter = new Device
-        {
-            Name = "电表-01",
-            Address = "192.168.1.20"
-        };
+        Device plc = new Device("PLC-01", "192.168.1.10");
+        Device meter = new Device("电表-01", "192.168.1.20");
 
         Console.WriteLine("--- 初始状态 ---");
         plc.ShowInfo();
