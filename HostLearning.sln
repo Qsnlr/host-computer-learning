@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloHost", "01_Console\Hel
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "W1Basics", "01_Console\W1Basics\W1Basics.csproj", "{78896BD5-A238-493F-B880-95878A7C2116}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "W2Devices", "01_Console\W2Devices\W2Devices.csproj", "{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -43,6 +45,18 @@ Global
 		{78896BD5-A238-493F-B880-95878A7C2116}.Release|x64.Build.0 = Release|Any CPU
 		{78896BD5-A238-493F-B880-95878A7C2116}.Release|x86.ActiveCfg = Release|Any CPU
 		{78896BD5-A238-493F-B880-95878A7C2116}.Release|x86.Build.0 = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|x64.Build.0 = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Debug|x86.Build.0 = Debug|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|x64.ActiveCfg = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|x64.Build.0 = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|x86.ActiveCfg = Release|Any CPU
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -50,5 +64,6 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{8C0772A8-5846-4BEE-A477-F66960389358} = {21629218-DAB3-770F-F2A6-4886467629F9}
 		{78896BD5-A238-493F-B880-95878A7C2116} = {21629218-DAB3-770F-F2A6-4886467629F9}
+		{9A1ABDB2-74A3-40EF-AA6E-DBB0C016FECC} = {21629218-DAB3-770F-F2A6-4886467629F9}
 	EndGlobalSection
 EndGlobal
