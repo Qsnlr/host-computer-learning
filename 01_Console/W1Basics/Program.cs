@@ -1,5 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
 using System;
+using System.Globalization;
 
 class Program
 {
@@ -20,6 +21,13 @@ class Program
 
             string? choice = Console.ReadLine();//读取用户输入并存入 choice。string? 表示这个字符串变量可能为 null。
             Console.WriteLine();
+            if (choice is null)
+            {
+                Console.WriteLine("输入已结束");
+                return;
+            }
+           
+
 
 
             switch (choice)
@@ -142,6 +150,11 @@ class Program
         while (true)
         {
             Console.Write("请输入你的猜测：");
+            string? input = Console.ReadLine();
+            if (input is null)
+            {
+                return;
+            }
             if (!int.TryParse(Console.ReadLine(), out int guess))//尝试把输入转换成整数
             {
                 Console.WriteLine("请输入整数。");
@@ -234,6 +247,10 @@ class Program
             while (true)
             {
                 Console.Write($"请输入第{i+ 1}个成绩（0到100）： ");
+                string? input = Console.ReadLine();
+                {
+                    return;
+                }
                 if ( double .TryParse(Console.ReadLine(), out double value)&& value >= 0 && value <= 100)//输入能成功转换为 double，并存入 value。
 
                 {
