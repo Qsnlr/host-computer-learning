@@ -7,26 +7,29 @@ class Program
     static void Main(string[] args)
     {
 
-        Device plc = new Device("PLC-01", "192.168.1.10");
+        PlcDevice plc = new PlcDevice("PLC-01", "192.168.1.10","S7-1200");
         Device meter = new Device("电表-01", "192.168.1.20");
 
-        Console.WriteLine("--- 初始状态 ---");
-        plc.ShowInfo();
+        Console.WriteLine("--- 设备信息 ---");
+        plc.ShowInfo();        // 继承自 Device
+        plc.ShowPlcInfo();     // PlcDevice 自己新增的方法
         meter.ShowInfo();
 
-        Console.WriteLine("--- PLC连接和重复连接 ---");
-        plc.Connect();
-        plc.Connect();
-        plc.ShowInfo();
+        Console.WriteLine("--- PLC未连接时读取 ---");
+        plc.ReadInputs();
 
-        Console.WriteLine("--- PLC断开和重复断开 ---");
-        plc.Disconnect();
+        Console.WriteLine("--- PLC连接后读取 ---");
+        plc.Connect();
+        plc.ShowInfo();
+        plc.ReadInputs();
+
+        Console.WriteLine("--- PLC断开后读取 ---");
         plc.Disconnect();
         plc.ShowInfo();
+        plc.ReadInputs();
 
         Console.WriteLine("--- 电表状态 ---");
         meter.ShowInfo();
         meter.Disconnect();
-        meter.ShowInfo();
     }
 }
