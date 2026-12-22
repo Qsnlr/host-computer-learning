@@ -155,7 +155,7 @@ class Program
             {
                 return;
             }
-            if (!int.TryParse(Console.ReadLine(), out int guess))//尝试把输入转换成整数
+            if (!int.TryParse(input, out int guess))//尝试把输入转换成整数
             {
                 Console.WriteLine("请输入整数。");
                 continue;
@@ -248,10 +248,11 @@ class Program
             {
                 Console.Write($"请输入第{i+ 1}个成绩（0到100）： ");
                 string? input = Console.ReadLine();
+                if (input is null)
                 {
                     return;
                 }
-                if ( double .TryParse(Console.ReadLine(), out double value)&& value >= 0 && value <= 100)//输入能成功转换为 double，并存入 value。
+                if ( double .TryParse(input, out double value)&& value >= 0 && value <= 100)//输入能成功转换为 double，并存入 value。
 
                 {
                     scores[i] = value;
