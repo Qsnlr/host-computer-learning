@@ -39,7 +39,7 @@ public class Device
         Console.WriteLine($"[{Name}] 已断开。");
     }
 
-    public void ShowInfo()
+    public virtual void ShowInfo()   // virtual 表示：允许子类用 override 重写这个方法
     {
         string status = IsConnected ? "已连接" : "未连接";
         Console.WriteLine($"[{Name}] 地址：{Address}，状态：{status}");
