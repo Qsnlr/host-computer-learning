@@ -2,7 +2,7 @@
 
 namespace W2Devices;
 
-public class Device
+public class Device : IDevice
 {
 
    public string Name { get; }
